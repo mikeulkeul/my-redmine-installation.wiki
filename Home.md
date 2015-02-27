@@ -1,1 +1,3 @@
-# Welcome to the my-redmine-installation wiki!
+* Some Project Management tools
+* Install Redmine cookbook for ubuntu server
+* Install my custom Redmine instance 
